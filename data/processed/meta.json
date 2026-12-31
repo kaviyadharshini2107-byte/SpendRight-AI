@@ -1,0 +1,18 @@
+{
+  "source_file": "INvideos.csv",
+  "t0": "2018-04-24T00:00:00+00:00",
+  "posts": 16785,
+  "creators_total": 1425,
+  "creators_eligible": 825,
+  "history_posts": 13318,
+  "test_posts": 3394,
+  "excluded_snapshot_after_t0": 73,
+  "first_snapshot": "2017-11-14",
+  "last_snapshot": "2018-06-14",
+  "model": {
+    "train_rows": 14928,
+    "calibration_rows": 1350,
+    "conformal_adjustment_log": 0.024,
+    "calibration_start": "2018-03-27"
+  }
+}

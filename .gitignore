@@ -1,0 +1,6 @@
+data/*.csv
+data/*.parquet
+data/*.json
+!data/processed/
+__pycache__/
+.streamlit/secrets.toml
